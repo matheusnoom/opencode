@@ -1,0 +1,45 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "providers": {
+    "opencode-go": {
+      "settings": {
+        "baseURL": "http://127.0.0.1:8787/w/opencode/compat/opencode-go/v1"
+      }
+    }
+  },
+  "mcp": {
+    "servers": {
+      "caveman": {
+        "type": "local",
+        "command": [
+          "/home/mathsro/.caveman/bin/caveman-mcp"
+        ],
+        "disabled": false
+      }
+    }
+  },
+  "model": "opencode-go/muse-ember-1.1",
+  "agents": {
+    "build": {
+      "model": "opencode-go/muse-ember-1.1#xhigh"
+    },
+    "plan": {
+      "model": "opencode-go/muse-ember-1.1#xhigh"
+    },
+    "explore": {
+      "model": "opencode-go/muse-ember-1.1h#low"
+    },
+    "general": {
+      "model": "opencode-go/muse-ember-1.1h#high"
+    },
+    "compaction": {
+      "model": "opencode-go/muse-ember-1.1h#low"
+    },
+    "title": {
+      "model": "opencode-go/hy4-flash#none"
+    },
+    "summary": {
+      "model": "opencode-go/hy4-flash#none"
+    }
+  }
+}
