@@ -23,6 +23,6 @@ Personal OpenCode configuration: `opencode.jsonc`, `cli.json`, theme, commands, 
 
    Full install is fine. `caveman enable opencode` regenerates the plugin, skills and commands, and fixes absolute paths (`/home/<user>/...`) for the new machine. Run it even though copies are tracked in this repo.
 
-4. Recreate `service.json` manually with your own password and `OPENCODE_API_KEY`. It is listed in `.gitignore` — never commit it.
+4. Just connect your provider in the OpenCode TUI, or create `service.json` manually with your own password and `OPENCODE_API_KEY`. `service.json` is listed in `.gitignore` — never commit it.
 
 5. Restart OpenCode.
